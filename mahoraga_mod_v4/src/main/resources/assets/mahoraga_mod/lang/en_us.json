@@ -1,0 +1,13 @@
+{
+  "entity.mahoraga_mod.mahoraga": "Mahoraga",
+  "entity.mahoraga_mod.immortal_mahoraga": "Mahoraga (Kill-Immune)",
+  "entity.mahoraga_mod.divine_slash": "Divine Slash",
+  "item.mahoraga_mod.mahoraga_spawn_egg": "Mahoraga Spawn Egg",
+  "item.mahoraga_mod.immortal_mahoraga_spawn_egg": "Kill-Immune Mahoraga Spawn Egg",
+  "item.mahoraga_mod.sacred_wheel": "Sacred Wheel of Summoning",
+  "death.attack.mahoraga_mod.divine_slash": "%1$s was cleaved by Mahoraga's Divine Slash",
+  "death.attack.mahoraga_mod.divine_slash.player": "%1$s was cleaved by %2$s",
+  "message.mahoraga_mod.adapted_stage1": "The Dharma Wheel turns... Mahoraga partially adapts to %s (50%% resistance).",
+  "message.mahoraga_mod.adapted_stage2": "The Dharma Wheel turns again! Mahoraga is now IMMUNE to %s!",
+  "message.mahoraga_mod.kill_blocked": "The Dharma Wheel resists /kill!"
+}

@@ -1,0 +1,13 @@
+{
+  "entity.mahoraga_mod.mahoraga": "Махорага",
+  "entity.mahoraga_mod.immortal_mahoraga": "Махорага (Иммунитет к /kill)",
+  "entity.mahoraga_mod.divine_slash": "Божественный разрез",
+  "item.mahoraga_mod.mahoraga_spawn_egg": "Яйцо призыва Махораги",
+  "item.mahoraga_mod.immortal_mahoraga_spawn_egg": "Яйцо призыва Махораги (не умирает от /kill)",
+  "item.mahoraga_mod.sacred_wheel": "Священное Колесо Призыва",
+  "death.attack.mahoraga_mod.divine_slash": "%1$s был рассечён Божественным разрезом Махораги",
+  "death.attack.mahoraga_mod.divine_slash.player": "%1$s был рассечён %2$s",
+  "message.mahoraga_mod.adapted_stage1": "Колесо Дхармы повернулось... Махорага частично адаптировался к «%s» (50%% защиты).",
+  "message.mahoraga_mod.adapted_stage2": "Колесо Дхармы повернулось снова! Махорага получил ПОЛНЫЙ иммунитет к «%s»!",
+  "message.mahoraga_mod.kill_blocked": "Колесо Дхармы отразило команду /kill!"
+}

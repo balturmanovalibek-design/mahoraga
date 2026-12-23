@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "mahoraga_mod",
+  "version": "${version}",
+  "name": "Mahoraga Mod (Divine General)",
+  "description": "Adds Divine General Mahoraga (adaptation, Dharma Wheel, mighty leap, flying slashes, summoning wheel) and a second Kill-Immune Mahoraga that survives /kill.",
+  "authors": [
+    "Custom Build"
+  ],
+  "license": "MIT",
+  "icon": "assets/mahoraga_mod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.mahoraga.mod.MahoragaMod"
+    ],
+    "client": [
+      "com.mahoraga.mod.client.MahoragaClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": ">=26.2",
+    "java": ">=25",
+    "fabric-api": "*",
+    "geckolib": ">=5.5.7"
+  }
+}

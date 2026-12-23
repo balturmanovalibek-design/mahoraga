@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mahoraga_mod:item/immortal_mahoraga_spawn_egg"
+  }
+}
